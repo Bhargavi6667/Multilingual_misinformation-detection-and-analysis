@@ -1,0 +1,358 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TruthLens | Multilingual Misinformation Detection</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">T</span>
+                TruthLens
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#how-it-works">How It Works</a>
+                <a href="#languages">Languages</a>
+                <a href="#analyze" class="nav-button">Analyze Text</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <span class="eyebrow">AI-POWERED INFORMATION ANALYSIS</span>
+
+                    <h1>
+                        See Beyond the
+                        <span>Information.</span>
+                        Discover the Truth.
+                    </h1>
+
+                    <p>
+                        An AI-based multilingual misinformation detection
+                        and analysis system designed to examine claims,
+                        retrieve relevant evidence, and provide explainable
+                        results across languages.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#analyze" class="primary-button">Start Analysis →</a>
+                        <a href="#about" class="secondary-button">Explore Project</a>
+                    </div>
+
+                    <div class="hero-note">
+                        <span class="status-dot"></span>
+                        Supporting multilingual information analysis
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="visual-card">
+                        <div class="visual-top">
+                            <span class="visual-label">TRUTHLENS ANALYSIS</span>
+                            <span class="visual-symbol">✦</span>
+                        </div>
+
+                        <div class="scan-icon">
+                            <span>⌕</span>
+                        </div>
+
+                        <h3>Understand the claim.</h3>
+                        <p>Analyze text, identify relevant evidence, and review the results.</p>
+
+                        <div class="visual-line"></div>
+
+                        <div class="visual-feature">
+                            <span class="feature-icon">01</span>
+                            <span>Language identification</span>
+                        </div>
+
+                        <div class="visual-feature">
+                            <span class="feature-icon">02</span>
+                            <span>Claim classification</span>
+                        </div>
+
+                        <div class="visual-feature">
+                            <span class="feature-icon">03</span>
+                            <span>Evidence retrieval</span>
+                        </div>
+                    </div>
+
+                    <div class="floating-badge">Multilingual AI</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats -->
+        <section class="stats-section">
+            <div class="container stats-grid">
+                <div class="stat-item">
+                    <h2>15</h2>
+                    <p>Target Languages</p>
+                </div>
+
+                <div class="stat-item">
+                    <h2>AI</h2>
+                    <p>Text Classification</p>
+                </div>
+
+                <div class="stat-item">
+                    <h2>NLP</h2>
+                    <p>Language Processing</p>
+                </div>
+
+                <div class="stat-item">
+                    <h2>360°</h2>
+                    <p>Result Analysis</p>
+                </div>
+            </div>
+
+            <p class="stats-note">
+                15 languages are the project target; actual prediction support
+                depends on available training data and evaluation.
+            </p>
+        </section>
+
+        <!-- About -->
+        <section class="section about-section" id="about">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">ABOUT THE PROJECT</span>
+
+                    <h2>Making Information <span>More Understandable</span></h2>
+
+                    <p>
+                        Misinformation can spread across digital platforms
+                        and language communities. TruthLens aims to help
+                        users examine information through machine learning,
+                        evidence retrieval, and explainable analysis.
+                    </p>
+                </div>
+
+                <div class="feature-grid">
+
+                    <article class="feature-card">
+                        <div class="card-icon">◎</div>
+                        <h3>Multilingual Analysis</h3>
+                        <p>
+                            Identify the language of submitted text and
+                            support misinformation analysis across
+                            selected languages.
+                        </p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="card-icon">⌕</div>
+                        <h3>Evidence Retrieval</h3>
+                        <p>
+                            Retrieve relevant information from a curated
+                            collection of fact-checking records.
+                        </p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="card-icon">▤</div>
+                        <h3>Explainable Results</h3>
+                        <p>
+                            Present classification outputs alongside
+                            retrieved evidence to help users understand
+                            the analysis.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works -->
+        <section class="section process-section" id="how-it-works">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">THE PROCESS</span>
+                    <h2>How <span>TruthLens</span> Works</h2>
+                    <p>A simple workflow for examining multilingual claims.</p>
+                </div>
+
+                <div class="process-grid">
+
+                    <div class="process-card">
+                        <span class="step-number">01</span>
+                        <div class="process-icon">✎</div>
+                        <h3>Enter Text</h3>
+                        <p>Submit a claim or statement for analysis.</p>
+                    </div>
+
+                    <div class="process-card">
+                        <span class="step-number">02</span>
+                        <div class="process-icon">文</div>
+                        <h3>Detect Language</h3>
+                        <p>Identify the language of the submitted text.</p>
+                    </div>
+
+                    <div class="process-card">
+                        <span class="step-number">03</span>
+                        <div class="process-icon">◈</div>
+                        <h3>Analyze Claim</h3>
+                        <p>Use the trained machine learning model to classify the claim.</p>
+                    </div>
+
+                    <div class="process-card">
+                        <span class="step-number">04</span>
+                        <div class="process-icon">✓</div>
+                        <h3>Review Evidence</h3>
+                        <p>Display retrieved evidence and analysis results.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Languages -->
+        <section class="section languages-section" id="languages">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">LANGUAGE COVERAGE</span>
+
+                    <h2>Designed for a <span>Multilingual World</span></h2>
+
+                    <p>
+                        The project targets the following languages.
+                        Actual model support depends on available training
+                        data and evaluation.
+                    </p>
+                </div>
+
+                <div class="language-grid">
+                    <div class="language-card"><strong>English</strong><span>EN</span></div>
+                    <div class="language-card"><strong>हिन्दी · Hindi</strong><span>HI</span></div>
+                    <div class="language-card"><strong>తెలుగు · Telugu</strong><span>TE</span></div>
+                    <div class="language-card"><strong>தமிழ் · Tamil</strong><span>TA</span></div>
+                    <div class="language-card"><strong>ಕನ್ನಡ · Kannada</strong><span>KN</span></div>
+                    <div class="language-card"><strong>മലയാളം · Malayalam</strong><span>ML</span></div>
+                    <div class="language-card"><strong>বাংলা · Bengali</strong><span>BN</span></div>
+                    <div class="language-card"><strong>मराठी · Marathi</strong><span>MR</span></div>
+                    <div class="language-card"><strong>ગુજરાતી · Gujarati</strong><span>GU</span></div>
+                    <div class="language-card"><strong>ਪੰਜਾਬੀ · Punjabi</strong><span>PA</span></div>
+                    <div class="language-card"><strong>اردو · Urdu</strong><span>UR</span></div>
+                    <div class="language-card"><strong>Español · Spanish</strong><span>ES</span></div>
+                    <div class="language-card"><strong>Français · French</strong><span>FR</span></div>
+                    <div class="language-card"><strong>Indonesia · Indonesian</strong><span>ID</span></div>
+                    <div class="language-card"><strong>العربية · Arabic</strong><span>AR</span></div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Analyze -->
+        <section class="section analyze-section" id="analyze">
+            <div class="container analyze-container">
+
+                <div class="analyze-info">
+                    <span class="eyebrow">TRY THE ANALYSIS</span>
+
+                    <h2>Have a claim to <span>examine?</span></h2>
+
+                    <p>
+                        Enter a statement in the box to perform language
+                        detection, machine learning classification, and
+                        related evidence retrieval.
+                    </p>
+
+                    <div class="analyze-points">
+                        <p>✓ Language identification</p>
+                        <p>✓ Machine learning classification</p>
+                        <p>✓ Related evidence retrieval</p>
+                    </div>
+                </div>
+
+                <div class="analyze-box">
+
+                    <form id="analyzeForm">
+
+                        <label for="claimText">Enter a claim or statement</label>
+
+                        <textarea
+                            id="claimText"
+                            placeholder="Type or paste the text you want to analyze..."
+                            required
+                        ></textarea>
+
+                        <div class="input-footer">
+                            <span id="charCount">0 characters</span>
+
+                            <button
+                                type="submit"
+                                class="primary-button"
+                                id="analyzeButton"
+                            >
+                                Analyze Claim →
+                            </button>
+                        </div>
+
+                        <p
+                            id="formMessage"
+                            class="form-message"
+                            aria-live="polite"
+                        ></p>
+
+                        <!-- Dynamic Analysis Results -->
+                        <div
+                            id="analysisResults"
+                            class="analysis-results"
+                            aria-live="polite"
+                            hidden
+                        ></div>
+
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <a href="#home" class="logo footer-logo">
+                <span class="logo-icon">T</span>
+                TruthLens
+            </a>
+
+            <p>Multilingual Misinformation Detection and Analysis</p>
+
+            <p class="copyright">
+                © <span id="year"></span> TruthLens. Academic Project.
+            </p>
+
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
